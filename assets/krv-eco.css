@@ -353,7 +353,11 @@ body .krv-eco-footer__legal .krv-eco-footer__req {
     padding-bottom: 0.6rem !important;
   }
   body.art-lb .drslon-hero__visual {
+    display: contents;
+  }
+  body.art-lb .drslon-hero__shot {
     order: -1;
+    width: 100%;
   }
   body.art-lb .drslon-hero__shot img {
     max-height: 168px !important;
