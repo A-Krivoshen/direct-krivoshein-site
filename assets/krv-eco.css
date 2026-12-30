@@ -416,3 +416,18 @@ body .krv-eco-footer__legal .krv-eco-footer__req {
     overflow: visible !important;
   }
 }
+
+/* AI-ready cross-link uses the same button blue as the other buttons. */
+body .krv-aiready__cta {
+  background: var(--krv-btn, #315fe8) !important;
+  color: #fff !important;
+}
+body .krv-aiready__cta:hover,
+body .krv-aiready__cta:focus-visible {
+  background: var(--krv-btn-hover, #244ac2) !important;
+  color: #fff !important;
+}
+/* The icon already has a margin. Drop the extra gap where a card title was removed. */
+.krv-asym-grid > .krv-reveal > .w-12 + p {
+  margin-top: 0 !important;
+}
