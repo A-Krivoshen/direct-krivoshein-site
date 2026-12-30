@@ -60,7 +60,6 @@
 - https://bots.krivoshein.site/ — Боты MAX/Telegram
 - https://direct.krivoshein.site/ — Яндекс.Директ
 - https://ai-ready.krivoshein.site/ — AI-ready
-- https://cybertools.cc/ — CyberTools — 300+ веб-инструментов
 - https://domaintools.site/ — DomainTools
 - https://support.krivoshein.site/ — Support / assistant
 
