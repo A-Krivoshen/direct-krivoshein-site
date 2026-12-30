@@ -347,7 +347,7 @@
   }
 
   function loadDict(cb) {
-    fetch((window.krvUrl ? krvUrl("assets/i18n-en.json?v=20261114metrics") : "/assets/i18n-en.json?v=20261114metrics"), { credentials: "same-origin" })
+    fetch((window.krvUrl ? krvUrl("assets/i18n-en.json?v=20261230polish") : "/assets/i18n-en.json?v=20261230polish"), { credentials: "same-origin" })
       .then(function (r) { if (!r.ok) throw new Error("dict"); return r.json(); })
       .then(function (d) { dict = d || {}; cb(); })
       .catch(function () { dict = {}; cb(); });
