@@ -63,3 +63,11 @@
 @media (min-width: 640px) {
   .krv-cookie { left: 1.25rem; right: auto; margin-inline: 0; }
 }
+
+button.krv-cookie__link {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: #e2e8f0;
+}
